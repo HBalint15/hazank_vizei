@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+}
+.tarolo {
+    font-family: Arial;
+    padding: 5px;
+}
+.fejlec {
+    background-color: rgb(79, 169, 79);
+    color: white;
+    border-radius: 0.5vw;
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 15px;
+    margin-bottom: 18px;
+}
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 18px;
+}
+.tartalom {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 22% 1fr;
+    gap: 18px;
+}
+.felso_ismerteto {
+    grid-column: span 4;
+    background-color: white;
+    padding: 5px 15px 15px 15px;
+    border-radius: 0.5vw;
+}
+img {
+    width: 100%;
+    border-radius: 0.5vw;
+}
+.ismertetok {
+    border-radius: 0.5vw;
+    background-color: white;
+    text-align: center;
+    padding: 5px 15px 15px 15px;
+}
+body {
+    background-color: rgb(228, 228, 228);
+}
